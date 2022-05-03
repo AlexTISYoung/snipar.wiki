@@ -1,0 +1,1 @@
+doc/conf.py is loaded when the "make html" command is issued for making sphinx documentation. You can attach functions to be run in the early stages of building inside setup(app) function. The function run_apidoc is responsible for running apidoc and creating the rst files for the project.
