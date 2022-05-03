@@ -1,0 +1,1 @@
+In accordance with PEP 517, the project needs to have a pyproject.toml file in its root. This file is responsible for setting up the build. This entails the specification of the backend used for build(not necessarily setup tools) and the requirements. With this in place, we can just use "pip install .". 
